@@ -1,0 +1,11 @@
+- Not Only SQL
+	- [[Key-Value Store]]
+	- [[Document-Oriented Databases]] (JSON)
+	- [[Graph Databases]]
+	- [[Extended (Nested) Relational Databases]]
+- Performance for simple operations
+- [[Scalability]] (Sharding)
+- Free and open source ?
+- Specialised [[Queries]] operations
+- No schema ?
+- Frustration with [[SQL]] model. More dynamic and expressive model

@@ -1,0 +1,1 @@
+An open source, in-memory, [[Key-Value Store]]. It is used for speeding up dynamic web applications with microseconds latency, making it useful as a cache or session store.
