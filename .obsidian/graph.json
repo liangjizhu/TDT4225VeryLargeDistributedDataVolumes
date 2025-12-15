@@ -1,0 +1,22 @@
+{
+  "collapse-filter": false,
+  "search": "path:0_LSM  ",
+  "showTags": false,
+  "showAttachments": true,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": -2.5,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0,
+  "repelStrength": 14.2559095580678,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.5574277322038388,
+  "close": false
+}

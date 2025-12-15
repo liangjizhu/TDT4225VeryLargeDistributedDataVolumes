@@ -1,0 +1,247 @@
+{
+  "main": {
+    "id": "e49c4a8b332a7366",
+    "type": "split",
+    "children": [
+      {
+        "id": "3b99b3d69f815b75",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "88fbc2824a5a3e9f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "0_LSM/0_Index.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "0_Index"
+            }
+          },
+          {
+            "id": "b18a7f5e12aa8bc3",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "book/Designing Data-Intensive Applications The Big Ideas Behind Reliable, Scalable, and Maintainable Systems by Martin Kleppmann (z-lib.org).pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Designing Data-Intensive Applications The Big Ideas Behind Reliable, Scalable, and Maintainable Systems by Martin Kleppmann (z-lib.org)"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4222c24b30c8cd95",
+    "type": "split",
+    "children": [
+      {
+        "id": "eb79f1b0a58f3a78",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c07f92a14e259aaa",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8bef4f45fe74d41b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c718903239e6c7b5",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "42bc2745d06dc5b5",
+    "type": "split",
+    "children": [
+      {
+        "id": "febf902444488b43",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6351b3526d6d3795",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "0_LSM/0_Index.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 0_Index"
+            }
+          },
+          {
+            "id": "bbe4645495f24471",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "899cf48697e2c5b0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b1116fbfd976ede2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b7fe98f6c4e7812a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c07f92a14e259aaa",
+  "lastOpenFiles": [
+    "Exams/Solution/2024FallSol.pdf",
+    "Exams/Solution/2023FallSol.pdf",
+    "Exams/Solution/2022FallSol.pdf",
+    "Exams/Solution/2022SpringSol.pdf",
+    "Exams/Solution/2020FallSol.pdf",
+    "Exams/Statement/2024Fall.pdf",
+    "Exams/Statement/2023Fall.pdf",
+    "Exams/Statement/2022Fall.pdf",
+    "Exams/Statement/2022Spring.pdf",
+    "Exams/Statement/2020Fall.pdf",
+    "Exams/Solution",
+    "0_LSM/0_Index.md",
+    "1_Reliable, Scalable and Maintainable Applictions/1_Index.md",
+    "0_LSM/SSDs.md",
+    "0_LSM/Parallel Input or Output.md",
+    "14_What Goes Around Comes Around/WiredTiger.md",
+    "14_What Goes Around Comes Around/Comments from Stonebraker or Pavlo.md",
+    "14_What Goes Around Comes Around/Enterprise Decision Making.md",
+    "14_What Goes Around Comes Around/Large Language Models (LLMs).md",
+    "14_What Goes Around Comes Around/Natural Languages (NLs).md",
+    "14_What Goes Around Comes Around/Out-Of-Box Experience.md",
+    "14_What Goes Around Comes Around/14_Index.md",
+    "14_What Goes Around Comes Around/Key Takeaways.md",
+    "14_What Goes Around Comes Around/Blockchain Databases.md",
+    "14_What Goes Around Comes Around/ResilientDB.md",
+    "14_What Goes Around Comes Around/BigChainDB.md",
+    "14_What Goes Around Comes Around/Fluree.md",
+    "14_What Goes Around Comes Around/Merkle Trees.md",
+    "14_What Goes Around Comes Around/Ledger.md",
+    "13_Trustworthy Data Systems/BlockchainDB.md",
+    "14_What Goes Around Comes Around/Hardware Accelerators.md",
+    "14_What Goes Around Comes Around/DeepGreenDB.md",
+    "14_What Goes Around Comes Around/GPU.md",
+    "14_What Goes Around Comes Around/FPGA.md",
+    "14_What Goes Around Comes Around/NewSQL Systems.md",
+    "14_What Goes Around Comes Around/Vitess Sharding Middleware.md",
+    "14_What Goes Around Comes Around/Pasted image 20251215153613.png",
+    "13_Trustworthy Data Systems/Pasted image 20251215021641.png",
+    "13_Trustworthy Data Systems/Pasted image 20251215021544.png",
+    "13_Trustworthy Data Systems/Pasted image 20251215020606.png",
+    "13_Trustworthy Data Systems/Pasted image 20251215015815.png",
+    "13_Trustworthy Data Systems/Pasted image 20251215014812.png",
+    "13_Trustworthy Data Systems/Pasted image 20251215014508.png",
+    "13_Trustworthy Data Systems/Pasted image 20251215014252.png",
+    "13_Trustworthy Data Systems/Pasted image 20251215013528.png",
+    "13_Trustworthy Data Systems/Pasted image 20251215005301.png",
+    "3_Storage and Retrieval/Untitled.canvas"
+  ]
+}
